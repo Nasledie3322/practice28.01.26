@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Practice28.01.26\practice\bin\Debug\net9.0\practice.exe
+C:\Users\user\Desktop\Practice28.01.26\practice\bin\Debug\net9.0\practice.deps.json
+C:\Users\user\Desktop\Practice28.01.26\practice\bin\Debug\net9.0\practice.runtimeconfig.json
+C:\Users\user\Desktop\Practice28.01.26\practice\bin\Debug\net9.0\practice.dll
+C:\Users\user\Desktop\Practice28.01.26\practice\bin\Debug\net9.0\practice.pdb
+C:\Users\user\Desktop\Practice28.01.26\practice\obj\Debug\net9.0\practice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Practice28.01.26\practice\obj\Debug\net9.0\practice.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Practice28.01.26\practice\obj\Debug\net9.0\practice.AssemblyInfo.cs
+C:\Users\user\Desktop\Practice28.01.26\practice\obj\Debug\net9.0\practice.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Practice28.01.26\practice\obj\Debug\net9.0\practice.dll
+C:\Users\user\Desktop\Practice28.01.26\practice\obj\Debug\net9.0\refint\practice.dll
+C:\Users\user\Desktop\Practice28.01.26\practice\obj\Debug\net9.0\practice.pdb
+C:\Users\user\Desktop\Practice28.01.26\practice\obj\Debug\net9.0\practice.genruntimeconfig.cache
+C:\Users\user\Desktop\Practice28.01.26\practice\obj\Debug\net9.0\ref\practice.dll
